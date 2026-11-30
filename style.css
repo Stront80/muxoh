@@ -1164,3 +1164,19 @@ h1 .ribbon {
     font-size: 2.2rem;
   }
 }
+
+/* Пригласительная эмблема вместо звезды и подписи. Круглая область
+   скрывает чёрные углы исходного JPEG, сам файл остаётся неизменённым. */
+.register-emblem {
+  display: block;
+  width: min(300px, 100%);
+  height: auto;
+  margin: 0 auto 28px;
+  clip-path: circle(48% at 50% 50%);
+}
+@media (max-width: 760px) {
+  .register-emblem {
+    width: min(250px, 100%);
+    margin-bottom: 22px;
+  }
+}
