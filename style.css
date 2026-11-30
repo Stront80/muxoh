@@ -991,3 +991,176 @@ h1 .ribbon {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+
+/* Версия 2. Все пользовательские иллюстрации показаны целиком.
+   Multiply согласует белую бумагу JPEG с кремовым фоном без правки исходников. */
+.hero-art img {
+  border-radius: 0;
+  mix-blend-mode: multiply;
+}
+.hero-art {
+  padding-right: 22px;
+}
+.about-illustration {
+  display: block;
+  width: 100%;
+  max-width: 310px;
+  margin: 26px auto 20px;
+  mix-blend-mode: multiply;
+}
+.about .section-heading .handwritten {
+  text-align: center;
+}
+.bonus {
+  border-radius: 12px;
+  padding-top: 14px;
+}
+.bonus-illustration {
+  display: block;
+  width: 100%;
+  margin: 0 auto 15px;
+  mix-blend-mode: multiply;
+}
+.bonus-star {
+  display: none;
+}
+.program-grid {
+  align-items: start;
+}
+.poster-section {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+  align-items: center;
+  border-top: 0;
+  border-bottom: 1px solid var(--line);
+}
+.poster-intro, .poster-link {
+  min-width: 0;
+}
+.poster-intro > p:not(.eyebrow, .handwritten) {
+  font-size: 15px;
+}
+.poster-intro .handwritten {
+  transform: rotate(-4deg);
+  margin-block: 30px;
+}
+.poster-link {
+  display: block;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: #fff3d3;
+  box-shadow: 6px 6px 0 #164b3e18;
+  text-decoration: none;
+  transition: transform .15s;
+}
+.poster-link:hover {
+  transform: translateY(-3px);
+}
+.poster-link img {
+  display: block;
+  width: 100%;
+}
+.poster-link > span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 5px 0;
+}
+.poster-link > span > span {
+  color: var(--red);
+  font-size: 24px;
+  line-height: 1;
+}
+@media (max-width: 760px) {
+  .hero-art {
+    padding: 0;
+    width: 100%;
+    max-width: 450px;
+  }
+  .about .section-heading {
+    display: grid;
+    grid-template-columns: 1fr 130px;
+    gap: 0 10px;
+    align-items: center;
+  }
+  .about .section-heading .eyebrow {
+    grid-column: 1 / -1;
+  }
+  .about .section-heading h2 {
+    font-size: 1.85rem;
+  }
+  .about-illustration {
+    margin: 0;
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .bonus {
+    padding-top: 18px;
+  }
+  .bonus-illustration {
+    max-width: 320px;
+  }
+  .poster-section {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .poster-intro h2 br {
+    display: none;
+  }
+  .poster-intro .handwritten {
+    display: none;
+  }
+  .poster-intro .poster-hint {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 350px) {
+  .about .section-heading {
+    grid-template-columns: 1fr 100px;
+  }
+  .about .section-heading h2 {
+    font-size: 1.65rem;
+  }
+}
+
+/* Три эмблемы из одного пользовательского JPEG. Файл не изменяем:
+   размер и позиции фона выбирают каждую эмблему, круг скрывает чёрные углы. */
+.result-icon.result-badge {
+  width: 154px;
+  height: 154px;
+  border: 0;
+  border-radius: 50%;
+  background-image: url('assets/results-badges.jpg');
+  background-repeat: no-repeat;
+  background-size: 312.2% auto;
+  background-position-y: center;
+}
+.result-badge.complexes {
+  background-position-x: .8%;
+}
+.result-badge.load {
+  background-position-x: 50%;
+}
+.result-badge.habit {
+  background-position-x: 99.2%;
+}
+@media (max-width: 760px) {
+  .result-icon.result-badge {
+    width: 84px;
+    height: 84px;
+  }
+  .result-grid article {
+    padding-left: 104px !important;
+    min-height: 84px;
+  }
+}
+/* Длинное слово в подписи открытки помещается и на узком телефоне. */
+@media (max-width: 350px) {
+  .winter-copy p {
+    font-size: 2.2rem;
+  }
+}
