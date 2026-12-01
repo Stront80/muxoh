@@ -1,23 +1,23 @@
-'use strict';
-// Без JavaScript навигация остаётся видимой, а FAQ работает нативно через details.
-document.documentElement.classList.add('js');
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#navigation');
-menuButton.hidden = false;
-function closeMenu() {
-  navigation.classList.remove('open');
-  menuButton.setAttribute('aria-expanded', 'false');
-}
-menuButton.addEventListener('click', () => {
-  const isOpen = navigation.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    const target = (link.getAttribute('href') === '#' ? document.body : document.querySelector(link.getAttribute('href')));
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth' });
+  });
 });
-navigation.addEventListener('click', event => {
-  if (event.target.closest('a')) closeMenu();
+
+const menuToggle = document.querySelector('.menu-toggle');
+const desktopNav = document.querySelector('.desktop-nav');
+menuToggle?.addEventListener('click', () => {
+  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+  menuToggle.setAttribute('aria-expanded', String(!isOpen));
+  desktopNav.classList.toggle('is-open', !isOpen);
 });
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && navigation.classList.contains('open')) {
-    closeMenu();
-    menuButton.focus();
-  }
+desktopNav?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    desktopNav.classList.remove('is-open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+  });
 });
+
