@@ -311,12 +311,13 @@ h1 .ribbon {
   position:relative;
   background:#fff4d6
 }
-.bonus-star {
+.bonus-emblem {
   display:block;
-  font-size:50px;
-  line-height:1;
-  color:var(--orange);
-  margin-bottom:14px
+  width:clamp(9rem, 42vw, 14rem);
+  max-width:100%;
+  height:auto;
+  margin:0 auto 14px;
+  mix-blend-mode:multiply;
 }
 .bonus .handwritten {
   margin-bottom:20px
