@@ -532,11 +532,11 @@ details p {
   margin-bottom:70px;
   background:#fff3d355
 }
-.register-snow {
-  font:60px/1 var(--serif);
-  color:var(--orange);
+.register-emblem {
   display:block;
-  margin-bottom:22px
+  width:clamp(7.5rem, 24vw, 10rem);
+  height:auto;
+  margin:0 auto 22px
 }
 .register h2 {
   font-size:clamp(2rem,4vw,3.25rem)
