@@ -262,11 +262,14 @@ h1 .ribbon {
   font-size:1.6rem;
   transform:rotate(-5deg)
 }
-.sun {
-  font:100px/1 var(--serif);
-  color:var(--orange);
+.about-emblem {
   display:block;
-  margin:20px 0
+  width:clamp(8.5rem, 15vw, 11rem);
+  max-width:100%;
+  height:auto;
+  margin:20px 0;
+  border-radius:50%;
+  mix-blend-mode:multiply
 }
 .prose p:last-child {
   margin-bottom:0
@@ -803,7 +806,7 @@ h1 .ribbon {
 .about .section-heading h2 {
   margin-bottom:0
 }
-.about .sun,.about .section-heading .handwritten {
+.about .about-emblem,.about .section-heading .handwritten {
   display:none
 }
 .eyebrow {
