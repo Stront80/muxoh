@@ -895,8 +895,10 @@ dl>div {
   display:none
 }
 .register .button {
-  font-size:1.45rem;
-  padding:14px 24px
+  max-width:100%;
+  font-size:clamp(1rem, 4.5vw, 1.45rem);
+  padding:14px clamp(8px, 3vw, 24px);
+  white-space:nowrap
 }
 .social {
   width:85px
@@ -952,11 +954,6 @@ dl>div {
    
 }
 
-  .register .button  {
-   max-width: 100%;
-   overflow-wrap: anywhere;
-   
-}
 
 
 }
