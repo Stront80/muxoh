@@ -356,16 +356,11 @@ h1 .ribbon {
   padding-left:38px
 }
 .result-icon {
-  display:flex;
-  border:2px solid var(--red);
-  width:57px;
-  height:57px;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  font:700 2rem var(--serif);
-  color:var(--red);
-  margin-bottom:25px
+  display:block;
+  width:76px;
+  height:76px;
+  object-fit:contain;
+  margin-bottom:22px
 }
 .result-grid p {
   font-size:16px
@@ -857,8 +852,8 @@ body {
 .result-icon {
   position:absolute;
   left:0;
-  width:51px;
-  height:51px
+  width:61px;
+  height:61px
 }
 .result-grid p {
   margin:0
