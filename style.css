@@ -217,15 +217,6 @@ h1 .ribbon {
 .green {
   background:var(--green)
 }
-.date-pill {
-  border-block:1px solid var(--orange);
-  width:fit-content;
-  padding:5px 14px;
-  font-size:17px;
-  font-weight:800;
-  color:var(--red);
-  margin-bottom:19px
-}
 .hero-description {
   font-size:16px;
   line-height:1.65;
@@ -771,10 +762,6 @@ h1 {
 h1 .ribbon {
   margin-inline:auto
 }
-.date-pill {
-  margin-inline:auto;
-  font-size:15px
-}
 .hero-description {
   margin-inline:auto;
   font-size:16px
@@ -986,4 +973,44 @@ h1 .ribbon {
   max-width: 100%;
   white-space: normal;
   overflow-wrap: anywhere;
+}
+
+/* Main seminar announcement, before the illustration at every width. */
+.seminar-date {
+  grid-column:1 / -1;
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  flex-wrap:wrap;
+  column-gap:clamp(.65rem,2.1vw,1.65rem);
+  row-gap:.25rem;
+  margin:0 0 clamp(1.2rem,4vw,2.35rem);
+  padding:clamp(.8rem,2vw,1.2rem);
+  text-align:center;
+  color:var(--paper);
+  background:var(--green);
+  border:1px solid var(--orange);
+  outline:2px solid var(--green);
+  outline-offset:3px;
+  border-radius:4px;
+  box-shadow:0 6px 0 #173f3530;
+}
+.seminar-date-label,.seminar-date-zone {
+  font:800 clamp(.8rem,1.5vw,1rem)/1.2 Arial,sans-serif;
+}
+.seminar-date-label {
+  color:#ffcf80;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.seminar-date time {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:.07em .28em;
+  font:700 clamp(1.75rem,4.7vw,3.55rem)/1.05 var(--serif);
+}
+.seminar-date time span { white-space:nowrap; }
+@media(max-width:600px) {
+  .seminar-date { flex-direction:column; align-items:center; gap:.3rem; }
 }
