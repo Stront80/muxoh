@@ -1014,3 +1014,25 @@ h1 .ribbon {
 @media(max-width:600px) {
   .seminar-date { flex-direction:column; align-items:center; gap:.3rem; }
 }
+
+/* Registration and existing contact channels in the first screen. */
+.hero-copy .hero-button {
+  max-inline-size:calc(100% - 10px);
+  padding-inline:clamp(14px,4vw,36px);
+  font-size:clamp(1.25rem,4.6vw,1.6rem);
+  margin-bottom:13px;
+  white-space:nowrap;
+}
+.hero-copy .hero-socials {
+  justify-content:flex-start;
+  align-items:center;
+  gap:12px;
+  margin-bottom:16px;
+}
+.hero-copy .hero-socials .social {
+  width:clamp(48px,14vw,62px);
+  flex:none;
+}
+@media(max-width:760px) {
+  .hero-copy .hero-socials { justify-content:center; }
+}
