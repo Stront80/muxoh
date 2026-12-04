@@ -20,7 +20,7 @@ h1 span,h1 em{display:table;color:var(--light);background:var(--red);transform:r
 h1 em{background:var(--green);margin-top:.10em}
 .lead{max-width:38ch;margin:0;font-size:1rem}
 .portrait{margin:16px 0 0;text-align:center;max-width:340px}
-.portrait img{display:block;width:min(78%,265px);height:auto;margin:auto;border-radius:50%;filter:drop-shadow(0 4px 0 #b18f5766)}
+.portrait img{display:block;width:min(78%,265px);height:auto;margin:auto;border-radius:8%;filter:drop-shadow(0 4px 0 #b18f5766)}
 .portrait figcaption{font-size:1.25rem;font-style:italic;font-weight:700;color:var(--red);margin-top:5px}
 .board{background:var(--light);border:1px solid var(--line);border-radius:8px;box-shadow:6px 6px 0 #91693035;padding:clamp(17px,4vw,36px);position:relative}
 .board::before{content:"";position:absolute;inset:5px;border:1px dashed #aa835477;border-radius:5px;pointer-events:none}
