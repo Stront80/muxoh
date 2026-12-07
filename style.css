@@ -1054,3 +1054,39 @@ h1 .ribbon {
 .register-game-link .register-emblem { margin:0 auto .5rem; max-width:100%; }
 .register-game-link:hover { color:var(--red); }
 .register-game-link:focus-visible { outline:3px solid var(--red); outline-offset:4px; }
+
+.registration-form {
+  display: grid;
+  gap: .65rem;
+  width: min(100%, 28rem);
+  margin: 1.5rem auto;
+  text-align: left;
+}
+
+.registration-form h3,
+.registration-form .registration-status {
+  margin: 0;
+}
+
+.registration-form input:not([type="hidden"]),
+.registration-form select {
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  border: 1px solid currentColor;
+  border-radius: .25rem;
+  background: #fffaf0;
+  color: #164b3e;
+  font: inherit;
+  font-size: max(1rem, 16px);
+}
+
+.registration-form button {
+  justify-self: start;
+  margin-top: .5rem;
+}
+
+.registration-form button:disabled {
+  opacity: .65;
+  cursor: default;
+}
